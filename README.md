@@ -25,7 +25,8 @@ O projeto foi construído utilizando as melhores práticas de desenvolvimento we
 ## 📁 Projetos em Destaque
 - **Olá Mundo:** Marco inicial na programação.
 - **Calculadora Python:** Exercício de lógica de backend.
+- **Integração Py-Node:** Sistema de comunicação entre Python e Node.js via APIs.
 - **Projeto Portfolio:** Este repositório, focado em organização e deploy.
 
----
+
 *Desenvolvido por Franklin Gonçalves.*
