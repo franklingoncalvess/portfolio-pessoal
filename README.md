@@ -1,27 +1,31 @@
-# 🚀 Portfólio Pessoal - Franklin Gonçalves
+# 🚀 Meu Portfólio Pessoal
 
-Este é o meu portfólio pessoal, desenvolvido para apresentar meus projetos, habilidades técnicas e facilitar o contato para oportunidades no mundo do desenvolvimento **Full Stack**.
+Este projeto é o meu cartão de visitas como desenvolvedor Full Stack. Ele reúne minha trajetória, habilidades técnicas e os principais projetos que venho desenvolvendo.
+
+## 🔗 Link do Portfólio
+[Clique aqui para acessar meu site](https://franklingoncalvess.github.io/portfolio-pessoal/)
 
 ## 🛠️ Tecnologias Utilizadas
-
 O projeto foi construído utilizando as melhores práticas de desenvolvimento web moderno:
 
-* **HTML5:** Estruturação semântica do conteúdo.
-* **CSS3:** Estilização avançada com Flexbox, Grid e animações personalizadas.
-* **JavaScript (ES6+):** Lógica para efeitos de digitação, interatividade e animações.
-* **ScrollReveal:** Biblioteca para animações de entrada fluidas ao rolar a página.
-* **Font Awesome:** Ícones vetoriais modernos.
+- **HTML5:** Estruturação semântica do conteúdo.
+- **CSS3:** Estilização avançada com Flexbox, Grid e animações personalizadas.
+- **JavaScript (ES6+):** Lógica para efeitos de digitação, interatividade e sistema de boas-vindas.
+- **ScrollReveal:** Biblioteca para animações de entrada fluidas ao rolar a página.
+- **Font Awesome:** Ícones vetoriais modernos.
+- **Infraestrutura:** Git, GitHub, Docker e Linux (WSL).
 
 ## 🌟 Funcionalidades
+- **Design Responsivo:** Adaptável para dispositivos móveis e desktop.
+- **Efeito de Digitação:** Tagline interativa no cabeçalho.
+- **Cards de Projetos:** Exibição clara do status dos repositórios.
+- **Badge de Visitante:** Sistema de boas-vindas personalizado via JavaScript (fixo na tela).
+- **Botão "Back to Top":** Melhora na experiência de navegação do usuário.
 
-* **Design Responsivo:** Adaptável para dispositivos móveis e desktop.
-* **Efeito de Digitação:** Tagline interativa no cabeçalho.
-* **Cards de Projetos:** Exibição clara do status dos repositórios.
-* **Badge de Visitante:** Sistema de boas-vindas personalizado via JavaScript.
-* **Botão "Back to Top":** Melhora na experiência de navegação do usuário.
+## 📁 Projetos em Destaque
+- **Olá Mundo:** Marco inicial na programação.
+- **Calculadora Python:** Exercício de lógica de backend.
+- **Projeto Portfolio:** Este repositório, focado em organização e deploy.
 
-## 📂 Como visualizar o projeto
-
-1. Faça o clone do repositório:
-   ```bash
-   git clone [https://github.com/franklingoncalvess/portfolio-pessoal.git](https://github.com/franklingoncalvess/portfolio-pessoal.git)
+---
+*Desenvolvido por Franklin Gonçalves.*
